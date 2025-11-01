@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #e3f2fd;
+}
+
+nav {
+  background: white;
+  padding: 15px 0;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav a.active {
+  color: #0d47a1;
+  border-bottom: 2px solid #0d47a1;
+}
+
+.section {
+  height: 100vh;
+  padding-top: 100px;
+  text-align: center;
+}
+
+img.profile {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 4px solid white;
+  object-fit: cover;
+}
+
+h1, h2 {
+  color: #0d47a1;
+}
