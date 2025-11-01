@@ -21,7 +21,7 @@ const Education = () => {
           </tr>
           <tr>
             <td style={{border:"2px solid #0d47a1",padding:"10px"}}>HSC</td>
-            <td style={{border:"2px solid #0d47a1",padding:"10px"}}>BGSV</td>
+            <td style={{border:"2px solid #0d47a1",padding:"10px"}}>CSMV</td>
             <td style={{border:"2px solid #0d47a1",padding:"10px"}}>2021</td>
           </tr>
         </tbody>
